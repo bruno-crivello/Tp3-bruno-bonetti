@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro Fan Club - Stephen Curry</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Fan Club de Stephen Curry</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#ranking">Top Jugadas</a></li>
+        <li><a href="index.html#wiki">Wiki Curry</a></li>
+        <li><a href="registro.html">Unirse</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section>
+
+<h2 class="destacado">Formulario de Inscripción</h2>
+
+<p>Completá tus datos para unirte al fan club de Stephen Curry.</p>
+
+<form onsubmit="alert('Registro enviado correctamente'); return false;">
+
+<!-- DATOS PERSONALES -->
+
+<div>
+<label for="usuario">Nombre de Usuario</label>
+<input type="text" id="usuario" name="usuario" placeholder="Slayer99" required>
+</div>
+
+<div>
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+</div>
+
+<div>
+<label for="password">Contraseña</label>
+<input type="password" id="password" name="password" required>
+</div>
+
+<div>
+<label for="fecha">Fecha de Nacimiento</label>
+<input type="date" id="fecha" name="fecha" required>
+</div>
+
+<!-- PREFERENCIAS -->
+
+<div>
+<label for="favorito">Jugador Favorito</label>
+<select id="favorito" name="favorito" required>
+<option value="">-- Elegí un jugador --</option>
+<option>Stephen Curry</option>
+<option>Klay Thompson</option>
+<option>Draymond Green</option>
+</select>
+</div>
+
+<!-- MEMBRESÍA (MEJORADO CON FIELDSET) -->
+
+<fieldset>
+<legend>Tipo de Membresía</legend>
+
+<div>
+<input type="radio" name="membresia" id="gratis" required>
+<label for="gratis">Membresía Gratuita</label>
+</div>
+
+<div>
+<input type="radio" name="membresia" id="vip">
+<label for="vip">Membresía VIP</label>
+</div>
+
+</fieldset>
+
+<!-- CHECKBOX -->
+
+<div>
+<input type="checkbox" id="terminos" name="terminos" required>
+<label for="terminos">Acepto recibir novedades</label>
+</div>
+
+<!-- BOTÓN -->
+
+<div>
+<button type="submit">Registrarse</button>
+</div>
+
+</form>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 Comunidad de Fans de Stephen Curry</p>
+
+<p>
+Seguinos en redes sociales:
+<a href="#">Instagram</a> |
+<a href="#">Twitter</a> |
+<a href="#">YouTube</a>
+</p>
+
+</footer>
+
+</body>
+</html>
